@@ -1,0 +1,23 @@
+[build]
+  publish = "."
+
+# Replace YOUR_TUNNEL_HOST below (all three lines) with your quick-tunnel hostname after ./start-tunnel.sh
+# Example hostname: philadelphia-whale-struct-graduated.trycloudflare.com
+
+[[redirects]]
+  from = "/"
+  to = "https://YOUR_TUNNEL_HOST/"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/webtak/*"
+  to = "https://YOUR_TUNNEL_HOST/webtak/:splat"
+  status = 302
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "https://YOUR_TUNNEL_HOST/:splat"
+  status = 302
+  force = true
