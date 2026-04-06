@@ -14,7 +14,8 @@ Static Netlify site that redirects visitors (with path preserved) to your TAK se
    git push -u origin main
    ```
 
-2. **Netlify:** Add site → Import repo → Branch `main`, **no** build command, **Publish directory:** `.`
+2. **Netlify:** Add site → Import repo → Branch `main`, **no** build command, **Publish directory:** `.`  
+   Until you replace **YOUR_TUNNEL_HOST** in `netlify.toml`, redirects point at a non-existent host—do step 4 before sharing the site URL.
 
 3. **Tunnel:** With TAK listening on `https://localhost:8446`, run `./start-tunnel.sh` (edit the script if your host/port differ).
 
